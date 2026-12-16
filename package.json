@@ -34,7 +34,6 @@
     "tsx": "^4.19.0",
     "typescript": "^5.6.0"
   }
-}
 {
   "compilerOptions": {
     "target": "ES2022",

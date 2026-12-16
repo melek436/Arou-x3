@@ -37,6 +37,7 @@
   "devDependencies": {
     "tsx": "^4.19.0"
   }
+}
 {
   "compilerOptions": {
     "target": "ES2022",

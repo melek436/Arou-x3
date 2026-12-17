@@ -5,6 +5,7 @@
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
+    "nolmpliciAny": false,
     "outDir": "dist"
   },
   "include": ["app.ts"]
